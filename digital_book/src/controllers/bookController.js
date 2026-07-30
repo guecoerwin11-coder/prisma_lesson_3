@@ -113,7 +113,7 @@ const updateBook = async (req, res) => {
 
         const { title,  price, stock, genre } = req.body;
 
-        // 💡 FIXED: Build dynamic payload to protect fields from 'undefined' overrides
+      
         const updateData = {};
         if (title !== undefined) updateData.title = title;
         if (price !== undefined) updateData.price = parseFloat(price);
